@@ -412,7 +412,7 @@ export function AboutPage() {
           </div>
         </div>
       </section>
-      <section className="section">
+      {/* <section className="section">
         <div className="container">
           <Reveal>
             <SectionHeading
@@ -433,7 +433,7 @@ export function AboutPage() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section> */}
       <CallToAction />
     </>
   )
