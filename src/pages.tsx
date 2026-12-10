@@ -422,15 +422,6 @@ export function AboutPage() {
             />
           </Reveal>
           <div className="founder-grid">
-            <Reveal>
-              <article className="founder-card">
-                <span className="founder-card__initials" aria-hidden="true">AR</span>
-                <div>
-                  <h3>Anusha R</h3>
-                  <p>Founder</p>
-                </div>
-              </article>
-            </Reveal>
             <Reveal delay={0.08}>
               <article className="founder-card">
                 <span className="founder-card__initials" aria-hidden="true">SR</span>
